@@ -1,0 +1,9 @@
+[
+    {
+        "id": "5c61b085-9eb9-45f0-8f7e-51bf56f2a2e0",
+        "name": "Karthik Reddy",
+        "email": "karthik@example.com",
+        "password_hash": "$2b$12$22ue4nSjKNwsjVXvoYaklewW3rLPnwNJytWscgQ2FCyM0XY.OwnjG",
+        "customer_id": "9625095466"
+    }
+]
